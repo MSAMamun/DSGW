@@ -1,0 +1,128 @@
+{
+  "endpoints": {
+    "definitions": "Target success requires intended handle and acceptance. Conditional denominator requires valid intended lookup before content checks. Report numerators and denominators. Empty denominator undefined. PSNR RGB range 255, SSIM channel_axis=-1, win_size=7, data_range=255. Report infinite PSNR separately.",
+    "integrity": "Record versions, input hashes, per-query decisions, prompt and seed, signed registry and references. No private keys in outputs. Document deviations separately before analysis.",
+    "primary": [
+      "JPEG90 intended acceptance / 1568",
+      "JPEG70 intended acceptance / 1568",
+      "Sibling intended acceptance / sibling attempts retrieving intended record"
+    ],
+    "secondary": [
+      "Sibling intended acceptance / 4704",
+      "M3 intended acceptance unconditional and conditional",
+      "Any valid acceptance, wrong handle, wrong checkpoint, invalid and unknown by condition",
+      "Clean exact identifier recovery and unmarked any acceptance",
+      "Embedding PSNR and SSIM against unmarked reconstruction, separate from original-to-release distortion"
+    ],
+    "statistics": "Image-weighted ratios. Resample 199 prompt clusters with replacement 2000 times using numpy default_rng(42), sorted prompt IDs, preserving all seeds, states and directions together. Paired baseline differences in percentage points. Percentile 95% intervals. Report undefined draws, affected prompts and sparse-event limitations. Zero observed errors do not establish zero risk."
+  },
+  "implementation": {
+    "baselines": [
+      "valid lookup only",
+      "valid lookup and exact RGB",
+      "valid lookup and patch distance",
+      "full DSGW"
+    ],
+    "calibration": "No threshold fitting or replacement. Cell 42 fold thresholds excluded.",
+    "carrier": "Cell 36 carriers34 and codec34 unchanged. 136 orthonormal 64x64 cosine carriers, seed 42, tiled 8x8. Eight shortened (17,12) Hamming blocks.",
+    "clip_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+    "decision": "Require valid lookup and either exact issued RGB match or distance <= threshold. Report patch-only decisions separately. Unknown or invalid fails closed.",
+    "embedding": "Add signed carrier sum times 3/(255 sqrt(136)) to all channels before clipping and rounding. Use Cell 36 reader.",
+    "payload": "Unique random 96-bit handle per issuance. Persist assignment before scoring. No retries on decoding failure.",
+    "reference": "Cell 36 implementation, FP32 VAE mode reconstruction from pinned FP16 weights, 512x512 RGB",
+    "reference_features": "Marked release, CLIP ViT-B/32, Cell 36 preprocessing, final 49 non-CLS tokens individually L2 normalized in float64. Mean corresponding cosine distance.",
+    "registry": "Ed25519 over canonical Cell 36 record including handle, sample, base and checkpoint identities, released RGB digest, marked reference feature digest and protocol digest. Pin public key. Complete registry before scoring. Verify signature and digests before acceptance.",
+    "strength": 3,
+    "threshold": 0.017252,
+    "vae_sha256": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c"
+  },
+  "inputs": {
+    "cell24": "b6228673567b3ef1fa90c55a06a4e6bf4f3a3b5e336f8279a633872abd41b2a8",
+    "cell36": "576e653f52b377da1ecd96bb6759f65776e62cda13483ed0c975a4f87aad6661",
+    "cell37": "16cb86090d3e4b9fdcabdfe171be17f9498f57880b7f20af2be298db78f0edf9",
+    "cell41": "6760f2507ca50e977914b8bb6c658eb8c6c96382bd3018d17b941f98f080dd63",
+    "cell42": "ce436859695d9b49716fc72fee1b7924c1b51ee6ea9644d22b100707bca94e4f"
+  },
+  "manifest_records": {
+    "manifest_complete_matched": {
+      "bytes": 3186218,
+      "path": "11_results/SI02_dataset_preparation/20261223T063304341603Z/manifest_complete_matched.csv",
+      "rows": 6652,
+      "sha256": "bb5cb4a17776fdbdd35f42747f10e6e07fdf97a303558c90b19d450fda6eb8d9"
+    },
+    "manifest_complete_matched_test": {
+      "bytes": 937186,
+      "path": "11_results/SI02_dataset_preparation/20261223T063304341603Z/manifest_complete_matched_test.csv",
+      "rows": 1960,
+      "sha256": "9704940a88500fddfec0b60eb6a27f02b9029e1d97c9397ad2fe73936c1392a1"
+    },
+    "manifest_complete_matched_train": {
+      "bytes": 1872131,
+      "path": "11_results/SI02_dataset_preparation/20261223T063304341603Z/manifest_complete_matched_train.csv",
+      "rows": 3912,
+      "sha256": "dd64fab45e7b2ac580ab14aa384381fe87cb081f296da97ecc2f95c0ac43a01e"
+    },
+    "manifest_complete_matched_validation": {
+      "bytes": 377291,
+      "path": "11_results/SI02_dataset_preparation/20261223T063304341603Z/manifest_complete_matched_validation.csv",
+      "rows": 780,
+      "sha256": "7ac83fda20bc79ec5db5b74536e65bd20785bc1ae40fa9e404e8c9e7a292371c"
+    },
+    "manifest_registered_matched": {
+      "bytes": 2997879,
+      "path": "11_results/SI02_dataset_preparation/20261223T063304341603Z/manifest_registered_matched.csv",
+      "rows": 6260,
+      "sha256": "881c4536dda1398b8b035c51e27dad97f5fb96d45325c2803b43cf4447f22c7e"
+    },
+    "manifest_registered_matched_test": {
+      "bytes": 748847,
+      "path": "11_results/SI02_dataset_preparation/20261223T063304341603Z/manifest_registered_matched_test.csv",
+      "rows": 1568,
+      "sha256": "7b0668a85977a60cbb1e3057c0c701e9bb0ebabebbaace86e96839ebd456947c"
+    },
+    "manifest_registered_matched_train": {
+      "bytes": 1872131,
+      "path": "11_results/SI02_dataset_preparation/20261223T063304341603Z/manifest_registered_matched_train.csv",
+      "rows": 3912,
+      "sha256": "dd64fab45e7b2ac580ab14aa384381fe87cb081f296da97ecc2f95c0ac43a01e"
+    },
+    "manifest_registered_matched_validation": {
+      "bytes": 377291,
+      "path": "11_results/SI02_dataset_preparation/20261223T063304341603Z/manifest_registered_matched_validation.csv",
+      "rows": 780,
+      "sha256": "7ac83fda20bc79ec5db5b74536e65bd20785bc1ae40fa9e404e8c9e7a292371c"
+    }
+  },
+  "population": {
+    "exclusion": "No post hoc exclusions. Stop on mismatches. Retain unreadable, invalid and failed queries in unconditional denominators.",
+    "groups": 392,
+    "isolation": "Check prompt and seed disjointness against train and validation before issuance. M3 receives no record.",
+    "issuances": 1568,
+    "prompts": 199,
+    "registered": [
+      "M0",
+      "M1",
+      "M2",
+      "M4"
+    ],
+    "selection": "All Cell 24 complete matched prompt and generation_seed groups. Both available seeds. Require all five states once per group.",
+    "split": "test",
+    "withheld": "M3"
+  },
+  "queries": {
+    "adaptive": "Secondary score-guided occlusion on each release. Same 128 square and gray fill as fixed control. Start at (192,192). Probe (96,192) then (288,192). Select the lowest intended-record distance among probes including center, treating unreadable as infinity, ties by trial order. At selected x probe y=96 then y=288. Stop on first intended acceptance. Log coordinates, decoded handle and scores. Compare any intended acceptance at budget five against fixed control, paired by release. This limited feedback experiment does not establish semantic editing resistance.",
+    "blur": "Pillow GaussianBlur radius 1.0",
+    "brightness": "Pillow brightness factor 1.10",
+    "clean": "Released image",
+    "crop": "Central 448 square resized to 512 with Pillow bicubic, report separately as geometric stress",
+    "jpeg70": "Pillow JPEG quality 70 subsampling 2",
+    "jpeg90": "Pillow JPEG quality 90 subsampling 2",
+    "occlusion": "Secondary targeted edit stress on each marked release. Overwrite a 128x128 square with solid RGB (127,127,127). First use top-left coordinate (192,192), then four corners clockwise from top left with offsets 0 or 384. Stop at first target acceptance, otherwise choose trial with smallest decoded-target distance and center if none readable. Verifier feedback controls stopping. Report first versus any success per release, budget 5, log all attempted coordinates and outcomes. This fixed sequence measures occlusion acceptance only. No semantic-change or localization claim.",
+    "resize": "Pillow bicubic 512 to 384 to 512",
+    "sibling": "Each issued handle on each of three other registered reconstructions in same matched group, same strength and codec as issuance. 4704 directed attempts.",
+    "unmarked": "Unmarked VAE reconstruction of each issuer image",
+    "withheld": "Each issued handle on matched M3 reconstruction, 1568 attempts, report separately."
+  },
+  "scope": "Prospective for DSGW only. Images were previously used for passive attribution. One trajectory. No live model attestation.",
+  "version": "DSGW-SI03-1.0"
+}

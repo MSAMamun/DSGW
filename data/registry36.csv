@@ -1,0 +1,6 @@
+condition,n,invalid,known,target_read,exact_rgb,accepted,target_accepted,wrong_state
+Clean,64,1,61,61,61,61,61,0
+JPEG90,64,1,61,61,0,61,61,0
+JPEG70,64,1,61,61,0,44,44,0
+Transfer,192,0,189,189,0,0,0,0
+Unmarked,64,64,0,0,0,0,0,0

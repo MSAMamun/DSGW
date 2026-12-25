@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite these research materials and the associated manuscript."
+title: "Dual-State Generative Watermarking: Verifying Checkpoint Claims Against Image References Under Recompression and Identifier Transfer"
+authors:
+  - family-names: "Al Mamun"
+    given-names: "Md. Selim"
+  - family-names: "Akhter"
+    given-names: "Fatema"
+version: "1.0.0"

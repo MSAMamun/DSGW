@@ -7,6 +7,8 @@ Md. Selim Al Mamun and Fatema Akhter · Research materials for manuscript v42
 A valid identifier can retrieve a record for the wrong image. In this experiment 6,066 of 6,272 directed transfers retrieved their intended record. The verifier accepted 21, or 0.335% of attempts and 0.346% of intended retrievals. These are two denominators for the same events. The signature authenticates the issuer's claim. It does not attest to the weights active at generation.
 
 [Supplementary material, Figures S1–S15 and selected cases](docs/DSGW_v42_Supplementary_Material.pdf)
+ 
+The linked PDF is a compressed reading copy. For the exact original, run `python restore_pdf.py` from the repository root. It combines the eight binary parts in docs/original, checks SHA-256 and writes the full 16-page PDF at the repository root. Use the original for detailed image inspection.
 
 ## Reproduce the analysis
 

@@ -1,0 +1,33 @@
+score,threshold_rounded,condition,n,flags
+Pixel MAE,0.046003,Blur,192,4
+Pixel MAE,0.046003,Brightness,192,29
+Pixel MAE,0.046003,JPEG70,192,0
+Pixel MAE,0.046003,JPEG90,192,0
+Pixel MAE,0.046003,Resize,192,4
+Pixel MAE,0.046003,Seed only,192,192
+Pixel MAE,0.046003,State only,576,480
+Pixel MAE,0.046003,Both,576,576
+Global,0.031935,Blur,192,0
+Global,0.031935,Brightness,192,0
+Global,0.031935,JPEG70,192,32
+Global,0.031935,JPEG90,192,3
+Global,0.031935,Resize,192,0
+Global,0.031935,Seed only,192,192
+Global,0.031935,State only,576,424
+Global,0.031935,Both,576,576
+Patch mean,0.017252,Blur,192,7
+Patch mean,0.017252,Brightness,192,2
+Patch mean,0.017252,JPEG70,192,39
+Patch mean,0.017252,JPEG90,192,4
+Patch mean,0.017252,Resize,192,1
+Patch mean,0.017252,Seed only,192,192
+Patch mean,0.017252,State only,576,572
+Patch mean,0.017252,Both,576,576
+Patch p90,0.03209,Blur,192,3
+Patch p90,0.03209,Brightness,192,3
+Patch p90,0.03209,JPEG70,192,41
+Patch p90,0.03209,JPEG90,192,5
+Patch p90,0.03209,Resize,192,1
+Patch p90,0.03209,Seed only,192,192
+Patch p90,0.03209,State only,576,572
+Patch p90,0.03209,Both,576,576

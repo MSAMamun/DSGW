@@ -1,0 +1,7 @@
+reference,policy,jpeg90_of64,jpeg70_of64,transfer_of189_readable
+marked,fixed,61,44,0
+vae,fixed,25,6,0
+original,fixed,3,0,0
+marked,leave_one_prompt_out,61,58,2
+vae,leave_one_prompt_out,59,58,10
+original,leave_one_prompt_out,58,58,11
