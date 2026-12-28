@@ -6,4 +6,6 @@ authors:
     given-names: "Md. Selim"
   - family-names: "Akhter"
     given-names: "Fatema"
-version: "1.0.0"
+version: "1.0.1"
+
+repository-code: "https://github.com/MSAMamun/DSGW"
